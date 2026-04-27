@@ -1,0 +1,180 @@
+**ACTUATORS**
+Actuator,Weather Data,Outdoor Dry Bulb,Environment
+Actuator,Weather Data,Outdoor Dew Point,Environment
+Actuator,Weather Data,Outdoor Relative Humidity,Environment
+Actuator,Weather Data,Diffuse Solar,Environment
+Actuator,Weather Data,Direct Solar,Environment
+Actuator,Weather Data,Wind Speed,Environment
+Actuator,Weather Data,Wind Direction,Environment
+Actuator,Schedule:Year,Schedule Value,ZONE CONTROL TYPE SCHED
+Actuator,Schedule:Compact,Schedule Value,ON
+Actuator,Schedule:Compact,Schedule Value,OFF
+Actuator,Schedule:Compact,Schedule Value,WORK EFFICIENCY
+Actuator,Schedule:Compact,Schedule Value,OPAQUESHADE
+Actuator,Schedule:Compact,Schedule Value,ZONE COMFORT CONTROL TYPE SCHED
+Actuator,Schedule:Compact,Schedule Value,DESIGN DAYS ONLY
+Actuator,Schedule:Compact,Schedule Value,TYPOPERATIVETEMPCONTROLSCH
+Actuator,Schedule:Compact,Schedule Value,ONWINTERDESIGNDAY
+Actuator,Schedule:Compact,Schedule Value,ONSUMMERDESIGNDAY
+Actuator,Schedule:Compact,Schedule Value,AIRVELOCITYSCHEDULE
+Actuator,Schedule:Compact,Schedule Value,OFF 24/7
+Actuator,Schedule:Compact,Schedule Value,WINDOW_CONTROL_COSIMULATION
+Actuator,Schedule:Compact,Schedule Value,OFFICE_OPENOFF_OCC
+Actuator,Schedule:Compact,Schedule Value,20001
+Actuator,Material,Surface Property Solar Absorptance,CAST CONCRETE (DENSE)_01
+Actuator,Material,Surface Property Thermal Absorptance,CAST CONCRETE (DENSE)_01
+Actuator,Material,Surface Property Visible Absorptance,CAST CONCRETE (DENSE)_01
+Actuator,Material,Surface Property Solar Absorptance,BRICKWORK OUTER_01
+Actuator,Material,Surface Property Thermal Absorptance,BRICKWORK OUTER_01
+Actuator,Material,Surface Property Visible Absorptance,BRICKWORK OUTER_01
+Actuator,Material,Surface Property Solar Absorptance,XPS EXTRUDED POLYSTYRENE  - CO2 BLOWING_00795
+Actuator,Material,Surface Property Thermal Absorptance,XPS EXTRUDED POLYSTYRENE  - CO2 BLOWING_00795
+Actuator,Material,Surface Property Visible Absorptance,XPS EXTRUDED POLYSTYRENE  - CO2 BLOWING_00795
+Actuator,Material,Surface Property Solar Absorptance,CONCRETE BLOCK (MEDIUM)_01
+Actuator,Material,Surface Property Thermal Absorptance,CONCRETE BLOCK (MEDIUM)_01
+Actuator,Material,Surface Property Visible Absorptance,CONCRETE BLOCK (MEDIUM)_01
+Actuator,Material,Surface Property Solar Absorptance,GYPSUM PLASTERING_0013
+Actuator,Material,Surface Property Thermal Absorptance,GYPSUM PLASTERING_0013
+Actuator,Material,Surface Property Visible Absorptance,GYPSUM PLASTERING_0013
+Actuator,Material,Surface Property Solar Absorptance,LINEARBRIDGINGLAYER
+Actuator,Material,Surface Property Thermal Absorptance,LINEARBRIDGINGLAYER
+Actuator,Material,Surface Property Visible Absorptance,LINEARBRIDGINGLAYER
+Actuator,OtherEquipment,Power Level,BLOC1:ZONECUBE LUMPED GAIN
+Actuator,Surface,Interior Surface Convection Heat Transfer Coefficient,BLOC1:ZONECUBE_WALL_2_0_0
+Actuator,Surface,Exterior Surface Convection Heat Transfer Coefficient,BLOC1:ZONECUBE_WALL_2_0_0
+Actuator,Surface,Interior Surface Convection Heat Transfer Coefficient,BLOC1:ZONECUBE_WALL_3_0_0
+Actuator,Surface,Exterior Surface Convection Heat Transfer Coefficient,BLOC1:ZONECUBE_WALL_3_0_0
+Actuator,Surface,Interior Surface Convection Heat Transfer Coefficient,BLOC1:ZONECUBE_WALL_4_0_0
+Actuator,Surface,Exterior Surface Convection Heat Transfer Coefficient,BLOC1:ZONECUBE_WALL_4_0_0
+Actuator,Surface,Interior Surface Convection Heat Transfer Coefficient,BLOC1:ZONECUBE_WALL_5_0_0
+Actuator,Surface,Exterior Surface Convection Heat Transfer Coefficient,BLOC1:ZONECUBE_WALL_5_0_0
+Actuator,Surface,Interior Surface Convection Heat Transfer Coefficient,BLOC1:ZONECUBE_FLOOR_0_0_0
+Actuator,Surface,Exterior Surface Convection Heat Transfer Coefficient,BLOC1:ZONECUBE_FLOOR_0_0_0
+Actuator,Surface,Interior Surface Convection Heat Transfer Coefficient,BLOC1:ZONECUBE_CEILING_1_0_0
+Actuator,Surface,Exterior Surface Convection Heat Transfer Coefficient,BLOC1:ZONECUBE_CEILING_1_0_0
+Actuator,Surface,Interior Surface Convection Heat Transfer Coefficient,BLOC1:ZONECUBE_WALL_3_0_0_0_0_0_WIN
+Actuator,Surface,Exterior Surface Convection Heat Transfer Coefficient,BLOC1:ZONECUBE_WALL_3_0_0_0_0_0_WIN
+Actuator,Surface,Construction State,BLOC1:ZONECUBE_WALL_2_0_0
+Actuator,Surface,Construction State,BLOC1:ZONECUBE_WALL_3_0_0
+Actuator,Surface,Construction State,BLOC1:ZONECUBE_WALL_4_0_0
+Actuator,Surface,Construction State,BLOC1:ZONECUBE_WALL_5_0_0
+Actuator,Surface,Construction State,BLOC1:ZONECUBE_FLOOR_0_0_0
+Actuator,Surface,Construction State,BLOC1:ZONECUBE_CEILING_1_0_0
+Actuator,Surface,Construction State,BLOC1:ZONECUBE_WALL_3_0_0_0_0_0_WIN
+Actuator,Surface,View Factor To Ground,BLOC1:ZONECUBE_WALL_2_0_0
+Actuator,Surface,Outdoor Air Drybulb Temperature,BLOC1:ZONECUBE_WALL_2_0_0
+Actuator,Surface,Outdoor Air Wetbulb Temperature,BLOC1:ZONECUBE_WALL_2_0_0
+Actuator,Surface,Outdoor Air Wind Speed,BLOC1:ZONECUBE_WALL_2_0_0
+Actuator,Surface,Outdoor Air Wind Direction,BLOC1:ZONECUBE_WALL_2_0_0
+Actuator,Surface,View Factor To Ground,BLOC1:ZONECUBE_WALL_3_0_0
+Actuator,Surface,Outdoor Air Drybulb Temperature,BLOC1:ZONECUBE_WALL_3_0_0
+Actuator,Surface,Outdoor Air Wetbulb Temperature,BLOC1:ZONECUBE_WALL_3_0_0
+Actuator,Surface,Outdoor Air Wind Speed,BLOC1:ZONECUBE_WALL_3_0_0
+Actuator,Surface,Outdoor Air Wind Direction,BLOC1:ZONECUBE_WALL_3_0_0
+Actuator,Surface,View Factor To Ground,BLOC1:ZONECUBE_WALL_4_0_0
+Actuator,Surface,Outdoor Air Drybulb Temperature,BLOC1:ZONECUBE_WALL_4_0_0
+Actuator,Surface,Outdoor Air Wetbulb Temperature,BLOC1:ZONECUBE_WALL_4_0_0
+Actuator,Surface,Outdoor Air Wind Speed,BLOC1:ZONECUBE_WALL_4_0_0
+Actuator,Surface,Outdoor Air Wind Direction,BLOC1:ZONECUBE_WALL_4_0_0
+Actuator,Surface,View Factor To Ground,BLOC1:ZONECUBE_WALL_5_0_0
+Actuator,Surface,Outdoor Air Drybulb Temperature,BLOC1:ZONECUBE_WALL_5_0_0
+Actuator,Surface,Outdoor Air Wetbulb Temperature,BLOC1:ZONECUBE_WALL_5_0_0
+Actuator,Surface,Outdoor Air Wind Speed,BLOC1:ZONECUBE_WALL_5_0_0
+Actuator,Surface,Outdoor Air Wind Direction,BLOC1:ZONECUBE_WALL_5_0_0
+Actuator,Surface,View Factor To Ground,BLOC1:ZONECUBE_WALL_3_0_0_0_0_0_WIN
+Actuator,Surface,Outdoor Air Drybulb Temperature,BLOC1:ZONECUBE_WALL_3_0_0_0_0_0_WIN
+Actuator,Surface,Outdoor Air Wetbulb Temperature,BLOC1:ZONECUBE_WALL_3_0_0_0_0_0_WIN
+Actuator,Surface,Outdoor Air Wind Speed,BLOC1:ZONECUBE_WALL_3_0_0_0_0_0_WIN
+Actuator,Surface,Outdoor Air Wind Direction,BLOC1:ZONECUBE_WALL_3_0_0_0_0_0_WIN
+Actuator,Zone,Outdoor Air Drybulb Temperature,BLOC1:ZONECUBE
+Actuator,Zone,Outdoor Air Wetbulb Temperature,BLOC1:ZONECUBE
+Actuator,Zone,Outdoor Air Wind Speed,BLOC1:ZONECUBE
+Actuator,Zone,Outdoor Air Wind Direction,BLOC1:ZONECUBE
+Actuator,AirFlow Network Window/Door Opening,Venting Opening Factor,BLOC1:ZONECUBE_WALL_3_0_0_0_0_0_WIN
+Actuator,Curve,Curve Result,BLOC1:ZONECUBE_WALL_2_0_0
+Actuator,Curve,Curve Result,BLOC1:ZONECUBE_WALL_3_0_0
+Actuator,Curve,Curve Result,BLOC1:ZONECUBE_WALL_3_0_0_0_0_0_WIN
+Actuator,Curve,Curve Result,BLOC1:ZONECUBE_WALL_4_0_0
+Actuator,Curve,Curve Result,BLOC1:ZONECUBE_WALL_5_0_0
+**INTERNAL_VARIABLES**
+InternalVariable,Other Equipment Design Level,BLOC1:ZONECUBE LUMPED GAIN
+InternalVariable,Zone Floor Area,BLOC1:ZONECUBE
+InternalVariable,Zone Air Volume,BLOC1:ZONECUBE
+InternalVariable,Zone Multiplier,BLOC1:ZONECUBE
+InternalVariable,Zone List Multiplier,BLOC1:ZONECUBE
+**PLUGIN_GLOBAL_VARIABLES**
+**TRENDS**
+**METERS**
+OutputMeter,Electricity:Facility
+OutputMeter,Electricity:Building
+OutputMeter,Electricity:Zone:BLOC1:ZONECUBE
+OutputMeter,Electricity:SpaceType:GENERAL
+OutputMeter,InteriorEquipment:Electricity
+OutputMeter,InteriorEquipment:Electricity:Zone:BLOC1:ZONECUBE
+OutputMeter,InteriorEquipment:Electricity:SpaceType:GENERAL
+OutputMeter,ELECTRIC EQUIPMENT#Bloc1:ZoneCube#02:InteriorEquipment:Electricity
+OutputMeter,ELECTRIC EQUIPMENT#Bloc1:ZoneCube#02:InteriorEquipment:Electricity:Zone:BLOC1:ZONECUBE
+OutputMeter,ELECTRIC EQUIPMENT#Bloc1:ZoneCube#02:InteriorEquipment:Electricity:SpaceType:GENERAL
+OutputMeter,EnergyTransfer:Facility
+OutputMeter,EnergyTransfer:Building
+OutputMeter,EnergyTransfer:Zone:BLOC1:ZONECUBE
+OutputMeter,Heating:EnergyTransfer
+OutputMeter,Heating:EnergyTransfer:Zone:BLOC1:ZONECUBE
+OutputMeter,General:Heating:EnergyTransfer
+OutputMeter,General:Heating:EnergyTransfer:Zone:BLOC1:ZONECUBE
+OutputMeter,Cooling:EnergyTransfer
+OutputMeter,Cooling:EnergyTransfer:Zone:BLOC1:ZONECUBE
+OutputMeter,General:Cooling:EnergyTransfer
+OutputMeter,General:Cooling:EnergyTransfer:Zone:BLOC1:ZONECUBE
+OutputMeter,ElectricityPurchased:Facility
+OutputMeter,ElectricityPurchased:Plant
+OutputMeter,Cogeneration:ElectricityPurchased
+OutputMeter,General:Cogeneration:ElectricityPurchased
+OutputMeter,ElectricitySurplusSold:Facility
+OutputMeter,ElectricitySurplusSold:Plant
+OutputMeter,Cogeneration:ElectricitySurplusSold
+OutputMeter,General:Cogeneration:ElectricitySurplusSold
+OutputMeter,ElectricityNet:Facility
+OutputMeter,ElectricityNet:Plant
+OutputMeter,Cogeneration:ElectricityNet
+OutputMeter,General:Cogeneration:ElectricityNet
+OutputMeter,Carbon Equivalent:Facility
+OutputMeter,CarbonEquivalentEmissions:Carbon Equivalent
+**VARIABLES**
+OutputVariable,Site Outdoor Air Drybulb Temperature,ENVIRONMENT
+OutputVariable,Other Equipment Electricity Energy,BLOC1:ZONECUBE LUMPED GAIN
+OutputVariable,Zone Mean Air Temperature,BLOC1:ZONECUBE
+OutputVariable,AFN Linkage Node 1 to Node 2 Mass Flow Rate,BLOC1:ZONECUBE_WALL_2_0_0
+OutputVariable,AFN Linkage Node 1 to Node 2 Volume Flow Rate,BLOC1:ZONECUBE_WALL_2_0_0
+OutputVariable,AFN Linkage Node 2 to Node 1 Volume Flow Rate,BLOC1:ZONECUBE_WALL_2_0_0
+OutputVariable,AFN Linkage Node 1 to Node 2 Pressure Difference,BLOC1:ZONECUBE_WALL_2_0_0
+OutputVariable,AFN Linkage Node 1 to Node 2 Mass Flow Rate,BLOC1:ZONECUBE_WALL_3_0_0
+OutputVariable,AFN Linkage Node 1 to Node 2 Volume Flow Rate,BLOC1:ZONECUBE_WALL_3_0_0
+OutputVariable,AFN Linkage Node 2 to Node 1 Volume Flow Rate,BLOC1:ZONECUBE_WALL_3_0_0
+OutputVariable,AFN Linkage Node 1 to Node 2 Pressure Difference,BLOC1:ZONECUBE_WALL_3_0_0
+OutputVariable,AFN Linkage Node 1 to Node 2 Mass Flow Rate,BLOC1:ZONECUBE_WALL_3_0_0_0_0_0_WIN
+OutputVariable,AFN Linkage Node 1 to Node 2 Volume Flow Rate,BLOC1:ZONECUBE_WALL_3_0_0_0_0_0_WIN
+OutputVariable,AFN Linkage Node 2 to Node 1 Volume Flow Rate,BLOC1:ZONECUBE_WALL_3_0_0_0_0_0_WIN
+OutputVariable,AFN Linkage Node 1 to Node 2 Pressure Difference,BLOC1:ZONECUBE_WALL_3_0_0_0_0_0_WIN
+OutputVariable,AFN Linkage Node 1 to Node 2 Mass Flow Rate,BLOC1:ZONECUBE_WALL_4_0_0
+OutputVariable,AFN Linkage Node 1 to Node 2 Volume Flow Rate,BLOC1:ZONECUBE_WALL_4_0_0
+OutputVariable,AFN Linkage Node 2 to Node 1 Volume Flow Rate,BLOC1:ZONECUBE_WALL_4_0_0
+OutputVariable,AFN Linkage Node 1 to Node 2 Pressure Difference,BLOC1:ZONECUBE_WALL_4_0_0
+OutputVariable,AFN Linkage Node 1 to Node 2 Mass Flow Rate,BLOC1:ZONECUBE_WALL_5_0_0
+OutputVariable,AFN Linkage Node 1 to Node 2 Volume Flow Rate,BLOC1:ZONECUBE_WALL_5_0_0
+OutputVariable,AFN Linkage Node 2 to Node 1 Volume Flow Rate,BLOC1:ZONECUBE_WALL_5_0_0
+OutputVariable,AFN Linkage Node 1 to Node 2 Pressure Difference,BLOC1:ZONECUBE_WALL_5_0_0
+OutputVariable,AFN Surface Venting Window or Door Opening Factor,BLOC1:ZONECUBE_WALL_3_0_0_0_0_0_WIN
+OutputVariable,AFN Surface Venting Window or Door Opening Modulation Multiplier,BLOC1:ZONECUBE_WALL_3_0_0_0_0_0_WIN
+OutputVariable,AFN Zone Infiltration Volume,BLOC1:ZONECUBE
+OutputVariable,AFN Zone Infiltration Air Change Rate,BLOC1:ZONECUBE
+OutputVariable,AFN Zone Mixing Volume,BLOC1:ZONECUBE
+OutputVariable,Zone Air Relative Humidity,BLOC1:ZONECUBE
+OutputVariable,Zone Air System Sensible Heating Energy,BLOC1:ZONECUBE
+OutputVariable,Zone Air System Sensible Cooling Energy,BLOC1:ZONECUBE
+OutputVariable,Facility Total Purchased Electricity Energy,WHOLE BUILDING
+OutputVariable,Facility Total Surplus Electricity Energy,WHOLE BUILDING
+OutputVariable,Facility Net Purchased Electricity Energy,WHOLE BUILDING
+OutputVariable,Environmental Impact Total N2O Emissions Carbon Equivalent Mass,SITE
+OutputVariable,Environmental Impact Total CH4 Emissions Carbon Equivalent Mass,SITE
+OutputVariable,Environmental Impact Total CO2 Emissions Carbon Equivalent Mass,SITE
